@@ -52,18 +52,18 @@ loan(100000000, 4.5, 360).firstPayment;
 각 계산이 왜 그렇게 되는지는 만든 이가 운영하는 [avblog.kr](https://avblog.kr/category/calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)에 예시와 함께 정리하고 있습니다.
 
 <!-- articles:start -->
-- [글자수 세기 헷갈릴 때, 띄어쓰기 포함·제외와 한글 2바이트·3바이트 차이](https://avblog.kr/posts/character-counter-bytes?utm_source=github&utm_medium=readme&utm_campaign=calculators)
-- [만 나이 계산기로 연 나이·청년 34세·국민연금 받는 나이 확인하기](https://avblog.kr/posts/age-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
-- [미국 연봉 실수령액 계산기, 2026년 세금 떼고 월급 얼마인지 따져 보기](https://avblog.kr/posts/us-salary-take-home-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
-- [의료비 세액공제 계산기, 3% 문턱 넘긴 병원비 환급액 구하는 법](https://avblog.kr/posts/medical-expense-tax-credit-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
-- [아동수당·부모급여 계산기로 보는 2026 출산 지원금 총액, 내 아이는 얼마?](https://avblog.kr/posts/child-allowance-parent-benefit?utm_source=github&utm_medium=readme&utm_campaign=calculators)
-- [호주 워킹홀리데이 세금 계산기로 보는 실수령액과 슈퍼 환급, 얼마나 남을까](https://avblog.kr/posts/australia-working-holiday-tax-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
-- [3.3% 계산기로 세후 실수령액과 세전 청구액 구하는 법](https://avblog.kr/posts/freelance-3-3-tax-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
-- [미국 배당 세금 계산기로 세후 월 배당과 필요한 투자금 구하는 법](https://avblog.kr/posts/us-dividend-tax-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
-- [전기요금 계산기로 보는 누진제 구간별 금액, 내 고지서는 왜 이렇게 나올까](https://avblog.kr/posts/electricity-bill-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
-- [미국 ETF 직투 vs 국내 상장 해외 ETF 세금 비교 계산기로 보는 갈림길과 ISA·연금](https://avblog.kr/posts/us-etf-tax-comparison-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
-- [신생아 특례대출 계산기로 월 상환액 먼저 보세요, 소득별 금리와 한도 정리](https://avblog.kr/posts/newborn-special-loan-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
-- [실업급여 조건 계산기로 180일과 퇴사 사유 인정 여부 확인하기](https://avblog.kr/posts/unemployment-eligibility-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [직원 인건비 계산기 2026, 월급 300만 원 직원에게 실제로 드는 돈은?](https://avblog.kr/posts/employer-labor-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [연장·야간·휴일수당 계산기로 야근 수당이 맞는지 직접 확인하는 법](https://avblog.kr/posts/overtime-pay-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [연말정산 환급액 계산기로 13월의 월급 미리 가늠하는 법](https://avblog.kr/posts/year-end-tax-refund-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [육아휴직 급여 계산기, 2026년 내 통상임금이면 월 얼마 받을까](https://avblog.kr/posts/parental-leave-pay-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [월세 세액공제 계산기로 내 환급액 확인하기, 월세 60만 원이면 얼마일까](https://avblog.kr/posts/rent-tax-credit-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [연금저축·IRP 세액공제 계산기로 구하는 올해 환급액과 남은 한도](https://avblog.kr/posts/pension-tax-credit-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [퇴직연금 DB·DC 비교 계산기로 보는 손익분기 수익률과 전환 시점](https://avblog.kr/posts/retirement-pension-db-dc-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [자동차세 계산기로 확인하는 2026년 세액, 배기량·차령·연납 공제까지](https://avblog.kr/posts/car-tax-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [청약 가점 계산기로 84점 만점 내 점수와 1년 뒤 점수 확인하기](https://avblog.kr/posts/subscription-score-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [종합소득세 계산기로 3.3% 프리랜서 환급과 추가 납부 미리 가늠하기](https://avblog.kr/posts/income-tax-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [건강보험 피부양자 자격 계산기로 연금·이자·재산 기준 한 번에 확인하기](https://avblog.kr/posts/dependent-eligibility-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
+- [연말정산 신용카드 소득공제 계산기, 내 공제액과 줄어드는 세금 한 번에 확인](https://avblog.kr/posts/card-deduction-calculator?utm_source=github&utm_medium=readme&utm_campaign=calculators)
 <!-- articles:end -->
 
 ## 참여
